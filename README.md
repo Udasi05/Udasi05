@@ -35,7 +35,7 @@
 
 ---
 
-### `01 // PROFILE`
+### `01 PROFILE`
 
 ```ts
 const anish = {
@@ -54,7 +54,7 @@ const anish = {
 
 ---
 
-### `02 // FEATURED ENGINEERING`
+### `02 FEATURED ENGINEERING`
 
 <table>
   <tr>
@@ -127,7 +127,7 @@ const anish = {
 
 ---
 
-### `03 // TECHNICAL ARSENAL`
+### `03 TECHNICAL ARSENAL`
 
 | Domain | Stack |
 | :--- | :--- |
@@ -139,7 +139,7 @@ const anish = {
 
 ---
 
-### `04 // ENGINEERING TELEMETRY`
+### `04 ENGINEERING TELEMETRY`
 
 <div align="center">
   <img height="168" src="https://github-stats-extended.vercel.app/api?username=Udasi05&show_icons=true&hide_border=false&bg_color=0A0A0A&border_color=27272A&title_color=FFFFFF&icon_color=D4D4D8&text_color=E4E4E7&rank_icon=github" alt="Anish Udasi GitHub Stats" />
@@ -163,7 +163,7 @@ const anish = {
 
 ---
 
-### `05 // CONTRIBUTION SNAKE`
+### `05 CONTRIBUTION SNAKE`
 
 <div align="center">
   <picture>
@@ -177,7 +177,7 @@ const anish = {
 
 ---
 
-### `06 // RECOGNITION & CREDENTIALS`
+### `06 RECOGNITION & CREDENTIALS`
 
 - **1st Runner-Up — SYRUS Hackathon (Fintech Track, Title Sponsor: GitHub)** · *Oct 2026*
 - **Top 20 — HackMol 7.0 (24-Hr Onsite National Hackathon, GDGC NIT Jalandhar)** · *Apr 2026*

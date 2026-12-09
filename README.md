@@ -1,15 +1,19 @@
 <!-- ===================================================================== -->
 <!--                    ANISH UDASI — GITHUB PROFILE README                -->
-<!--       Minimalist Senior-Engineer Dark & Gold Aesthetic (Udasi05)      -->
+<!--          Minimalist Monochrome Black & White Aesthetic (Udasi05)      -->
 <!-- ===================================================================== -->
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:141923,100:0D1117&height=185&section=header&text=ANISH%20UDASI&fontSize=48&fontColor=E5B567&fontAlignY=44&desc=Systems%20%E2%80%A2%20Backend%20%E2%80%A2%20Applied%20AI%20Engineering&descSize=16&descAlignY=68&descColor=9BA3B0&animation=fadeIn" alt="Anish Udasi Header Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,100:141414&height=175&section=header&text=ANISH%20UDASI&fontSize=46&fontColor=FFFFFF&fontAlignY=44&desc=Systems%20%E2%80%A2%20Backend%20%E2%80%A2%20Applied%20AI%20Engineering&descSize=15&descAlignY=68&descColor=A1A1AA&animation=fadeIn" alt="Anish Udasi Header Banner" />
 </div>
 
 <div align="center">
   <a href="https://portfolioanishudasi.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1100&color=E5B567&center=true&vCenter=true&multiline=false&width=720&height=38&lines=Building+systems+from+first+principles+%E2%80%94+VCS+engines%2C+APIs+%26+AI+pipelines;B.E.+Computer+Engineering+%40+VESIT+Mumbai+%E2%80%A2+Class+of+2027+(8.43+CGPA);1st+Runner-Up+%40+SYRUS+Hackathon+(GitHub+Fintech+Track)+%E2%80%A2+Top+20+%40+NIT+Jalandhar;Open+to+Software+Engineering+%26+Backend+Roles" alt="Typing SVG" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1100&color=F4F4F5&center=true&vCenter=true&multiline=false&width=720&height=36&lines=Building+systems+from+first+principles+%E2%80%94+VCS+engines%2C+APIs+%26+AI+pipelines;B.E.+Computer+Engineering+%40+VESIT+Mumbai+%E2%80%A2+Class+of+2027+(8.43+CGPA);1st+Runner-Up+%40+SYRUS+Hackathon+(GitHub+Fintech+Track)+%E2%80%A2+Top+20+%40+NIT+Jalandhar;Open+to+Software+Engineering+%26+Backend+Roles" />
+      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1100&color=111111&center=true&vCenter=true&multiline=false&width=720&height=36&lines=Building+systems+from+first+principles+%E2%80%94+VCS+engines%2C+APIs+%26+AI+pipelines;B.E.+Computer+Engineering+%40+VESIT+Mumbai+%E2%80%A2+Class+of+2027+(8.43+CGPA);1st+Runner-Up+%40+SYRUS+Hackathon+(GitHub+Fintech+Track)+%E2%80%A2+Top+20+%40+NIT+Jalandhar;Open+to+Software+Engineering+%26+Backend+Roles" />
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1100&color=52525B&center=true&vCenter=true&multiline=false&width=720&height=36&lines=Building+systems+from+first+principles+%E2%80%94+VCS+engines%2C+APIs+%26+AI+pipelines;B.E.+Computer+Engineering+%40+VESIT+Mumbai+%E2%80%A2+Class+of+2027+(8.43+CGPA);1st+Runner-Up+%40+SYRUS+Hackathon+(GitHub+Fintech+Track)+%E2%80%A2+Top+20+%40+NIT+Jalandhar;Open+to+Software+Engineering+%26+Backend+Roles" alt="Typing SVG" />
+    </picture>
   </a>
 </div>
 
@@ -17,13 +21,13 @@
 
 <div align="center">
   <a href="https://portfolioanishudasi.vercel.app">
-    <img src="https://img.shields.io/badge/PORTFOLIO-LIVE_SITE-0D1117?style=for-the-badge&logo=vercel&logoColor=E5B567&labelColor=161B22&color=E5B567" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-LIVE_SITE-111111?style=for-the-badge&logo=vercel&logoColor=FFFFFF&labelColor=0A0A0A&color=27272A" alt="Portfolio" />
   </a>&nbsp;
   <a href="https://www.linkedin.com/in/anishudasi05/">
-    <img src="https://img.shields.io/badge/LINKEDIN-ANISH_UDASI-0D1117?style=for-the-badge&logo=linkedin&logoColor=E5B567&labelColor=161B22&color=2A2F3A" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-ANISH_UDASI-111111?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=0A0A0A&color=27272A" alt="LinkedIn" />
   </a>&nbsp;
   <a href="mailto:anishudasi14@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-ANISHUDASI14%40GMAIL.COM-0D1117?style=for-the-badge&logo=gmail&logoColor=E5B567&labelColor=161B22&color=2A2F3A" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-ANISHUDASI14%40GMAIL.COM-111111?style=for-the-badge&logo=gmail&logoColor=FFFFFF&labelColor=0A0A0A&color=27272A" alt="Email" />
   </a>
 </div>
 
@@ -138,21 +142,21 @@ const anish = {
 ### `04 // ENGINEERING TELEMETRY`
 
 <div align="center">
-  <img height="168" src="https://github-stats-extended.vercel.app/api?username=Udasi05&show_icons=true&hide_border=false&bg_color=0D1117&border_color=2A2F3A&title_color=E5B567&icon_color=E5B567&text_color=E6EDF3&rank_icon=github" alt="Anish Udasi GitHub Stats" />
+  <img height="168" src="https://github-stats-extended.vercel.app/api?username=Udasi05&show_icons=true&hide_border=false&bg_color=0A0A0A&border_color=27272A&title_color=FFFFFF&icon_color=D4D4D8&text_color=E4E4E7&rank_icon=github" alt="Anish Udasi GitHub Stats" />
   &nbsp;
-  <img height="168" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Udasi05&layout=compact&langs_count=8&hide_border=false&bg_color=0D1117&border_color=2A2F3A&title_color=E5B567&text_color=E6EDF3" alt="Top Languages" />
+  <img height="168" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Udasi05&layout=compact&langs_count=8&hide_border=false&bg_color=0A0A0A&border_color=27272A&title_color=FFFFFF&text_color=E4E4E7" alt="Top Languages" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Udasi05&background=0D1117&border=2A2F3A&stroke=2A2F3A&ring=E5B567&fire=E5B567&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=E5B567&sideLabels=9BA3B0&dates=8B949E&border_radius=6" alt="GitHub Streak Stats" />
+  <img src="https://streak-stats.demolab.com/?user=Udasi05&background=0A0A0A&border=27272A&stroke=27272A&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=E4E4E7&currStreakLabel=FFFFFF&sideLabels=A1A1AA&dates=71717A&border_radius=6" alt="GitHub Streak Stats" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img width="96%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Udasi05&bg_color=0D1117&color=9BA3B0&line=E5B567&point=E6EDF3&area=true&area_color=E5B567&title_color=E5B567&custom_title=30-Day%20Contribution%20Activity&hide_border=false" alt="30-Day Contribution Activity Graph" />
+  <img width="96%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Udasi05&bg_color=0A0A0A&color=A1A1AA&line=FFFFFF&point=FFFFFF&area=true&area_color=52525B&title_color=FFFFFF&custom_title=30-Day%20Contribution%20Activity&hide_border=false" alt="30-Day Contribution Activity Graph" />
 </div>
 
 <br/>
@@ -183,5 +187,5 @@ const anish = {
 <br/>
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:141923,100:0D1117&height=42&section=footer&text=Built%20with%20precision%20%E2%80%A2%20portfolioanishudasi.vercel.app&fontSize=12&fontColor=8B949E" alt="Footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,100:141414&height=40&section=footer&text=portfolioanishudasi.vercel.app&fontSize=12&fontColor=A1A1AA" alt="Footer" />
 </div>

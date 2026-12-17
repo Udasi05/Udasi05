@@ -71,7 +71,7 @@ const anish = {
     <td width="50%" valign="top">
       <p>
         <sub><code>CAPSTONE · APPLIED AI</code></sub><br/>
-        <strong><a href="https://github.com/Udasi05/Capstone">IntelliTender — AI Tender Platform</a></strong>
+        <strong><a href="https://github.com/Udasi05/IntelliTender-Anish">IntelliTender — AI Tender Platform</a></strong>
       </p>
       <p>
         End-to-end procurement platform spanning <strong>56 REST APIs</strong>, <strong>13 MongoDB collections</strong>, and <strong>4-role RBAC</strong> (CPO, PO, Committee, Vendor). Features <strong>Tesseract OCR</strong> ingestion, <code>bge-m3</code> + <strong>BM25 hybrid search</strong>, automated QCBS/L1 scoring, and milestone risk auditing.
